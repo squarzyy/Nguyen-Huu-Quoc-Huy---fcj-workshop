@@ -51,4 +51,4 @@ Bạn có thể bắt đầu áp dụng ngay thông qua 4 thói quen cơ bản s
 <img width="955" height="540" alt="image" src="https://github.com/user-attachments/assets/33ead5f6-6a84-4815-bcd9-6e2590dbeb01" />
 
 **Link bài viết:**
-<https://www.facebook.com/share/153tbhDi7kk/?>
+[<https://www.facebook.com/share/153tbhDi7kk/?>](https://www.facebook.com/share/p/19zywjwky7/)
