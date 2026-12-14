@@ -1,59 +1,54 @@
 ---
-title: "Blog 3"
+title: "Blog 1"
 date: 2026-11-24
 weight: 1
 chapter: false
-pre: " <b> 3.3. </b> "
+pre: " <b> 3.1. </b> "
 ---
+# PHÂN QUYỀN TRUY CẬP AN TOÀN THEO NGUYÊN TẮC LEAST PRIVILEGE VỚI AWS IAM
 
-# AMAZON VPC LÀ GÌ? HIỂU NHANH VỀ "NGÔI NHÀ RIÊNG" CỦA BẠN TRÊN AWS
+Khi mới làm quen với AWS, nhiều người thường có thói quen gán quyền `AdministratorAccess` cho mọi user hoặc ứng dụng để "chạy cho nhanh, đỡ lỗi quyền". Tuy nhiên, trong môi trường thực tế, đây là một trong những rủi ro bảo mật lớn nhất. Giải pháp chuẩn để kiểm soát vấn đề này chính là áp dụng nguyên tắc **Least Privilege (Đặc quyền tối thiểu)** với AWS IAM.
 
-Khi mới bắt đầu làm quen với Cloud, nhiều bạn thường đặt máy chủ (EC2) hay cơ sở dữ liệu (RDS) lên chạy ngay mà chưa để ý đến mạng bên dưới. Nhưng trong thực tế, việc tách biệt và kiểm soát luồng mạng chính là nền tảng để hệ thống an toàn. Và đó là lúc **Amazon VPC (Virtual Private Cloud)** xuất hiện.
+### 1. Nguyên tắc Least Privilege là gì?
 
-### 1. Hình dung siêu đơn giản về VPC
+Hiểu một cách đơn giản: **Chỉ cấp đúng những quyền cần thiết để một người hoặc một dịch vụ hoàn thành công việc của họ. Không hơn và cũng không kém.**
 
-Hãy tưởng tượng AWS là một khu đô thị lớn, còn VPC là một khu biệt thự riêng biệt dành cho hệ thống của bạn. Bên trong khu vực riêng đó, bạn có thể tự quy hoạch:
+**Ví dụ:**
+* Một ứng dụng chạy trên EC2 chỉ cần đọc ảnh từ một bucket S3 cụ thể → chỉ nên cấp quyền `s3:GetObject` trên đúng bucket đó, thay vì cấp `AmazonS3FullAccess` cho toàn bộ tài khoản.
+* Một thực tập sinh chỉ cần xem log để debug → chỉ cấp quyền đọc trên CloudWatch Logs thay vì quyền xóa hoặc chỉnh sửa hạ tầng.
 
-* Địa chỉ IP nội bộ (dải CIDR, ví dụ `10.0.0.0/16`)
-* Phân chia thành các khu nhỏ hơn gọi là **Subnet**
-* Quy định ai được đi ra ngoài Internet, ai chỉ được ở trong nội bộ
+Nếu chẳng may tài khoản hoặc ứng dụng đó bị lộ thông tin xác thực, thiệt hại cũng sẽ bị giới hạn trong phạm vi rất nhỏ.
 
-Nhờ có VPC, tài nguyên của bạn được cô lập logic với các khách hàng khác trên AWS và bạn nắm quyền kiểm soát cấu hình mạng cho riêng mình.
+### 2. Cách áp dụng Least Privilege hiệu quả trong AWS IAM
 
-**Ví dụ:** Nhà bạn nằm ở ngoại ô có số nhà đầy đủ, có khoảng đất riêng sau nhà. Với mảnh đất này bạn có thể lựa chọn xây một hồ bơi, một vườn hoa hay một góc trồng trọt sau nhà và hoàn toàn tách biệt với các nhà khác. Vì là nhà mình, bạn có thể quyết định ai có thể đến thăm hoặc ở lại tùy ý.
+Bạn có thể bắt đầu áp dụng ngay thông qua 4 thói quen cơ bản sau:
 
-### 2. Các khái niệm cốt lõi cần nắm
+* **Dùng IAM Role thay vì gắn Access Key cứng:** Khi ứng dụng trên EC2 hoặc Lambda cần gọi tới S3, DynamoDB..., hãy gắn IAM Role cho dịch vụ đó. AWS sẽ tự động cấp và xoay vòng thông tin xác thực tạm thời, tránh rủi ro lộ Access Key trong source code hoặc file cấu hình.
+* **Quản lý quyền theo IAM Group:** Thay vì gắn policy rời rạc cho từng cá nhân, hãy gom người dùng vào các nhóm theo vai trò (ví dụ: `Developers`, `Testers`, `ReadOnly-Audit`) để dễ kiểm soát và thu hồi quyền khi cần.
+* **Thu hẹp phạm vi trong IAM Policy:** Khi viết hoặc chọn Policy, hãy chú ý 3 yếu tố chính:
+  * **Action:** Chỉ định rõ hành động được phép (ví dụ `s3:GetObject`, `s3:PutObject` thay vì `s3:*`).
+  * **Resource:** Chỉ định rõ ARN của tài nguyên cụ thể thay vì để dấu `*` (tất cả tài nguyên).
+  * **Condition (nếu cần):** Giới hạn thêm điều kiện như chỉ cho phép truy cập từ một dải IP nhất định hoặc bắt buộc bật MFA.
+* **Rà soát và loại bỏ quyền thừa định kỳ:** Sử dụng công cụ **IAM Access Analyzer** (hoặc tab *Last Accessed* trong IAM) để kiểm tra xem user/role nào đang có quyền nhưng nhiều tháng không dùng tới, từ đó thu hẹp lại cho sát thực tế.
 
-Bạn không cần nhớ toàn bộ tài liệu mạng phức tạp ngay từ đầu đâu, chỉ cần hiểu rõ 4 mảnh ghép sau là đủ đọc hiểu hầu hết kiến trúc cơ bản rồi nha:
+### 3. Một vài nguyên tắc bảo mật đi kèm không nên bỏ qua
 
-* **VPC & CIDR Block:** Vùng mạng ảo và dải địa chỉ IP tổng của VPC đó.
-* **Public Subnet vs. Private Subnet:**
-  * **Public Subnet:** Phù hợp cho các thành phần cần giao tiếp trực tiếp với Internet (như web server công khai, load balancer), đi kèm route ra **Internet Gateway (IGW)**.
-  * **Private Subnet:** Phù hợp cho database hoặc backend nội bộ. Không nên mở trực tiếp ra Internet để giảm rủi ro bị tấn công.
-* **Security Group (SG):** "Tường lửa" hoạt động ở cấp độ tài nguyên (như EC2 instance), mang tính **stateful** (nếu cho phép request đi vào thì response tương ứng tự động được đi ra).
-* **Network ACL (NACL):** Lớp kiểm soát lưu lượng ở cấp độ Subnet, mang tính **stateless** (cần cấu hình rõ cả chiều inbound và outbound).
-
-### 3. Một vài lưu ý nhỏ cho người mới
-
-Mặc dù nghe có vẻ đơn giản nhưng ta cũng nên nắm rõ những quy tắc sau để tránh rắc rối:
-
-* **Đặt tên rõ ràng:** Khi tạo VPC, Subnet, Route Table hay Security Group, hãy đặt tên có quy ước (ví dụ `vpc-dev-ap-southeast-1`, `snet-private-db-1a`) để không bị rối khi hệ thống lớn hơn.
-* **Tránh mở `0.0.0.0/0` bừa bãi:** Với cổng quản trị như SSH (port 22) hay RDP (port 3389), chỉ nên mở cho IP của bạn thay vì mở cho toàn bộ Internet.
-* **Dọn dẹp tài nguyên sau khi làm lab/test (nhớ suốt đời luôn):** Dù bản thân VPC không tính phí tạo mạng cơ bản, một số thành phần đi kèm (như **NAT Gateway**) có thể phát sinh chi phí nếu bạn quên xóa sau khi thực hành xong. Đừng như mình, bay mấy $ khi để NAT qua đêm.
+* **Không dùng tài khoản Root cho công việc hằng ngày:** Hãy bật MFA cho Root user, cất kỹ và chỉ dùng tài khoản IAM có phân quyền phù hợp để thao tác.
+* **Bật MFA cho tất cả IAM Users:** Thêm một lớp xác thực giúp giảm thiểu đáng kể nguy cơ bị chiếm quyền nếu mật khẩu vô tình bị lộ.
 
 ### Tóm lại
 
-Amazon VPC giúp bạn xây dựng một không gian mạng riêng, có trật tự và an toàn hơn cho tài nguyên trên AWS. Nắm vững VPC, Subnet và Security Group sẽ giúp bạn tự tin hơn rất nhiều khi triển khai các dịch vụ khác.
+Áp dụng Least Privilege không làm hệ thống của bạn phức tạp hơn, mà giúp bạn kiểm soát rõ ràng ai đang làm gì trên tài khoản AWS. Tập thói quen cấp quyền "vừa đủ dùng" ngay từ những lần thực hành đầu tiên sẽ là nền tảng cực kỳ quan trọng trên hành trình làm việc với Cloud.
 
 **Nguồn tham khảo:**
-1. AWS Documentation, What is Amazon VPC? — <https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html>
-2. AWS Documentation, How Amazon VPC works — <https://docs.aws.amazon.com/vpc/latest/userguide/how-it-works.html>
-3. AWS Documentation, Subnets for your VPC — <https://docs.aws.amazon.com/vpc/latest/userguide/configure-subnets.html>
-4. AWS Documentation, Pricing for NAT gateways — <https://docs.aws.amazon.com/vpc/latest/userguide/nat-gateway-pricing.html>
+1. AWS Well-Architected Framework, SEC03-BP02: Grant least privilege access — <https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/sec_permissions_least_privileges.html>
+2. AWS IAM FAQs, What are least-privilege permissions? — <https://aws.amazon.com/iam/faqs/>
+3. AWS IAM User Guide, IAM roles — <https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html>
+4. AWS Service Authorization Reference, Actions, resources, and condition keys — <https://docs.aws.amazon.com/service-authorization/latest/reference/reference_policies_actions-resources-contextkeys.html>
 
-**Images:**
-<img width="1197" height="540" alt="image" src="https://github.com/user-attachments/assets/c4c9d502-9cc3-4fd2-bec8-20e34d7e98d7" />
+**Hình ảnh:**
 
+<img width="955" height="540" alt="image" src="https://github.com/user-attachments/assets/33ead5f6-6a84-4815-bcd9-6e2590dbeb01" />
 
-**Post link:**
-<https://www.facebook.com/share/1AJRKi1ZWx/?>
+**Link bài viết:**
+<https://www.facebook.com/share/153tbhDi7kk/?>
