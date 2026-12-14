@@ -1,58 +1,54 @@
 ---
 title: "Blog 3"
 date: 2026-11-24
-weight: 1
+weight: 3
 chapter: false
 pre: " <b> 3.3. </b> "
 ---
 
-# WHAT IS AMAZON VPC? A QUICK GUIDE TO YOUR "PRIVATE HOME" ON AWS
+# SECURE ACCESS CONTROL FOLLOWING THE LEAST PRIVILEGE PRINCIPLE WITH AWS IAM
 
-When first getting started with the Cloud, many beginners immediately launch servers (EC2) or databases (RDS) without paying much attention to the underlying network. In reality, isolating and controlling network traffic is the foundation of a secure system—and that is where **Amazon VPC (Virtual Private Cloud)** comes in.
+When getting started with AWS, many beginners tend to attach `AdministratorAccess` to every user or application to "get things running quickly and avoid permission errors." However, in production environments, this is one of the biggest security risks. The standard solution to mitigate this issue is applying the **Principle of Least Privilege** using AWS IAM.
 
-### 1. A Super Simple Way to Picture VPC
+### 1. What is the Principle of Least Privilege?
 
-Imagine AWS as a massive metropolis, and a VPC as a private, gated villa dedicated solely to your system. Inside that private space, you have full control over planning:
+Simply put: **Grant only the exact permissions required for a user or service to perform their intended tasks—no more, no less.**
 
-* Internal IP addresses (a CIDR range, e.g., `10.0.0.0/16`)
-* Subdividing the space into smaller zones called **Subnets**
-* Deciding who can access the public Internet and who stays strictly internal
+**Examples:**
+* An application running on EC2 that only needs to read images from a specific S3 bucket → grant only `s3:GetObject` on that exact bucket, rather than attaching `AmazonS3FullAccess` across the entire account.
+* An intern who only needs to view logs for debugging → grant read-only access to CloudWatch Logs rather than permissions to delete or modify infrastructure.
 
-With a VPC, your resources are logically isolated from other AWS customers, giving you complete control over your own network configuration.
+If an account or application's credentials are ever compromised, the potential blast radius is strictly contained within a minimal scope.
 
-**Example:** Picture owning a house in the suburbs with its own street number and a private backyard. On that land, you can choose to build a swimming pool, a flower garden, or a vegetable patch, completely separated from your neighbors. Because it's your own home, you decide who gets to visit or stay.
+### 2. How to Effectively Apply Least Privilege in AWS IAM
 
-### 2. Core Concepts You Need to Know
+You can start implementing this principle right away through these four core practices:
 
-You don't need to memorize complex networking manuals right from day one—understanding these four building blocks is enough to read most basic cloud architectures:
+* **Use IAM Roles instead of hardcoded Access Keys:** When applications on EC2 or Lambda need to interact with services like S3 or DynamoDB, attach an IAM Role to the compute resource. AWS automatically issues and rotates temporary security credentials, eliminating the risk of exposing Access Keys in source code or configuration files.
+* **Manage permissions via IAM Groups:** Instead of attaching standalone policies to individual users, organize users into role-based groups (e.g., `Developers`, `Testers`, `ReadOnly-Audit`) to simplify permission management and revocation.
+* **Narrow the scope in IAM Policies:** When authoring or selecting a policy, pay close attention to three key elements:
+  * **Action:** Explicitly specify allowed actions (e.g., `s3:GetObject`, `s3:PutObject` instead of `s3:*`).
+  * **Resource:** Specify the exact ARN of the target resource instead of using a wildcard `*` (all resources).
+  * **Condition (when needed):** Add extra guardrails, such as restricting access to specific IP ranges or enforcing Multi-Factor Authentication (MFA).
+* **Periodically review and remove unused permissions:** Leverage **IAM Access Analyzer** (or the *Last Accessed* tab in the IAM console) to identify users or roles holding permissions they haven't used in months, and trim them down to match actual usage.
 
-* **VPC & CIDR Block:** The virtual network environment and its overall IP address range.
-* **Public Subnet vs. Private Subnet:**
-  * **Public Subnet:** Suitable for components that need direct communication with the Internet (such as public web servers or load balancers), paired with a route to an **Internet Gateway (IGW)**.
-  * **Private Subnet:** Ideal for databases or internal backends. Avoid exposing these directly to the Internet to reduce attack surface.
-* **Security Group (SG):** A virtual firewall operating at the resource level (such as an EC2 instance). It is **stateful** (if an inbound request is allowed, the corresponding outbound response is automatically permitted).
-* **Network ACL (NACL):** A traffic control layer at the Subnet level. It is **stateless** (both inbound and outbound rules must be explicitly configured).
+### 3. Essential Accompanying Security Best Practices
 
-### 3. A Few Quick Tips for Beginners
-
-Even though it sounds straightforward, keep these golden rules in mind to avoid common pitfalls:
-
-* **Use clear naming conventions:** When creating VPCs, Subnets, Route Tables, or Security Groups, stick to a consistent naming pattern (e.g., `vpc-dev-ap-southeast-1`, `snet-private-db-1a`) so things stay manageable as your system grows.
-* **Avoid opening `0.0.0.0/0` carelessly:** For administrative ports like SSH (port 22) or RDP (port 3389), restrict access strictly to your own IP address rather than exposing them to the entire Internet.
-* **Clean up resources after labs/tests (a rule for life):** While creating a basic VPC itself is free, associated components (such as a **NAT Gateway**) accrue hourly charges if left running after practice. Don't be like me and lose several dollars leaving a NAT Gateway running overnight!
+* **Do not use the Root account for daily tasks:** Enable MFA on the Root user, store its credentials securely, and use appropriately scoped IAM users or roles for day-to-day operations.
+* **Enable MFA for all IAM Users:** Adding an extra layer of authentication significantly reduces the risk of account takeover if a password is accidentally exposed.
 
 ### Summary
 
-Amazon VPC lets you build a private, well-organized, and secure network space for your AWS resources. Mastering VPCs, Subnets, and Security Groups will give you far greater confidence when deploying other services.
+Applying Least Privilege does not make your system harder to manage; rather, it gives you clear visibility and control over who is doing what in your AWS account. Building the habit of granting "just enough" permissions from your very first hands-on labs will serve as a critical foundation throughout your Cloud journey.
 
 **References:**
-1. AWS Documentation, What is Amazon VPC? — <https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html>
-2. AWS Documentation, How Amazon VPC works — <https://docs.aws.amazon.com/vpc/latest/userguide/how-it-works.html>
-3. AWS Documentation, Subnets for your VPC — <https://docs.aws.amazon.com/vpc/latest/userguide/configure-subnets.html>
-4. AWS Documentation, Pricing for NAT gateways — <https://docs.aws.amazon.com/vpc/latest/userguide/nat-gateway-pricing.html>
+1. AWS Well-Architected Framework, SEC03-BP02: Grant least privilege access — <https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/sec_permissions_least_privileges.html>
+2. AWS IAM FAQs, What are least-privilege permissions? — <https://aws.amazon.com/iam/faqs/>
+3. AWS IAM User Guide, IAM roles — <https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html>
+4. AWS Service Authorization Reference, Actions, resources, and condition keys — <https://docs.aws.amazon.com/service-authorization/latest/reference/reference_policies_actions-resources-contextkeys.html>
 
 **Images:**
-<img width="1197" height="540" alt="image" src="https://github.com/user-attachments/assets/235629be-06fe-4fe3-9b2b-fe0f9c0495ed" />
+<img width="955" height="540" alt="image" src="https://github.com/user-attachments/assets/9eecce7d-14d8-431e-83db-1f04d5b46517" />
 
 **Post link:**
-<https://www.facebook.com/share/1AJRKi1ZWx/?>
+<https://www.facebook.com/share/153tbhDi7kk/?>
