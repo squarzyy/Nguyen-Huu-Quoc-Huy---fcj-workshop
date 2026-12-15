@@ -1,6 +1,6 @@
 ---
 title: "Sharing and Feedback"
-date: 2024-01-01
+date: 2026-12-15
 weight: 7
 chapter: false
 pre: " <b> 7. </b> "
@@ -27,12 +27,11 @@ The work culture is quite positive; everyone interacts and collaborates in a cal
 The company organizes small workshops, which serve as excellent opportunities to expand one’s professional network and broaden one’s knowledge.
 
 ### Additional Questions
-- What I appreciate most is the structured work environment with clear rules and a consistent schedule. I personally value a stable workplace, as it allows me to focus effectively on my tasks. - One area where I believe the company could improve is by ensuring that updates are communicated more consistently via the portal. I have observed significant and important changes to the FCAJ guidelines—such as updates to submission procedures or workshop content—that directly impact our projects. Yet, there were rarely any notifications about these major changes on the portal or via WhatsApp. I am concerned that if team members do not check the guidelines constantly, their project development process could be severely affected in terms of both time and effort. That said, I truly appreciate the hard work of the Admin team.
+- What I appreciate most is the structured work environment with clear rules and a consistent schedule. I personally value a stable workplace, as it allows me to focus effectively on my tasks.
+- One area where I believe the company could improve is by ensuring that updates are communicated more consistently via the portal. I have observed significant and important changes to the FCAJ guidelines—such as updates to submission procedures or workshop content—that directly impact our projects. Yet, there were rarely any notifications about these major changes on the portal or via WhatsApp. I am concerned that if team members do not check the guidelines constantly, their project development process could be severely affected in terms of both time and effort. That said, I truly appreciate the hard work of the Admin team.
 - If I were to recommend this program to friends interested in this field, I would still suggest AWS, as the knowledge one can gain here serves as a powerful springboard for future growth.
 
 ---
 
 ### Suggestions & Expectations
-- Do you have any suggestions to improve the internship experience?  
-- Would you like to continue this program in the future?  
-- Any other comments (free sharing):
+
