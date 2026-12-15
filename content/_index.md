@@ -26,7 +26,8 @@ chapter: false
 
 &emsp; **Internship Duration:** From 12/10/2026 to 31/12/2026
 
-![Your profile picture](/images/avatar.png)
+<img width="960" height="1280" alt="me" src="https://github.com/user-attachments/assets/973569e7-ca10-4a35-821e-854ae5790597" />
+
 
 ### Report Content
 
