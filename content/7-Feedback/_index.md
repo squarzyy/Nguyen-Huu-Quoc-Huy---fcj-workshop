@@ -6,38 +6,29 @@ chapter: false
 pre: " <b> 7. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
+### General Assessment
 
-> Here, you can freely share your personal opinions about your experience participating in the First Cloud AI Journey program. This will help the FCAJ team improve any shortcomings based on the following aspects:
+**1. Work Environment**
+The work environment is friendly and open. The workspace is comfortable and airy, with well-defined rules and a stable schedule.
 
-### Overall Evaluation
+**2. Support from Mentors / Team Admins**
+I would like to offer an objective observation here. While I am generally very satisfied with the support provided by the mentors, there were times when I felt they could have been a bit more proactive; this sometimes made me hesitant to reach out for help. That said, I truly appreciate their openness in welcoming questions and their willingness to engage with various ways of expressing ideas.
 
-**1. Working Environment**  
-The working environment is very friendly and open. FCAJ members are always willing to help whenever I encounter difficulties, even outside working hours. The workspace is tidy and comfortable, helping me focus better. However, I think it would be nice to have more social gatherings or team bonding activities to strengthen relationships.
+**3. Alignment Between Work and Field of Study**
+Although this is not my primary area of ​​specialization, the tasks and workload assigned to me were well-aligned with the general knowledge from my field of study. Furthermore, I was able to explore many new areas.
 
-**2. Support from Mentor / Team Admin**  
-The mentor provides very detailed guidance, explains clearly when I don’t understand, and always encourages me to ask questions. The admin team supports administrative tasks, provides necessary documents, and creates favorable conditions for me to work effectively. I especially appreciate that the mentor allows me to try and solve problems myself instead of just giving the answer.
+**4. Opportunities for Learning & Skill Development**
+During my internship, I gained significant knowledge in AI development and Cloud Computing. At the same time, this experience indirectly helped me strengthen my expertise in my own major.
 
-**3. Relevance of Work to Academic Major**  
-The tasks I was assigned align well with the knowledge I learned at university, while also introducing me to new areas I had never encountered before. This allowed me to both strengthen my foundational knowledge and gain practical skills.
+**5. Culture & Team Spirit**
+The work culture is quite positive; everyone interacts and collaborates in a calm, respectful manner. My teammates were highly cooperative and always eager to support one another.
 
-**4. Learning & Skill Development Opportunities**  
-During the internship, I learned many new skills such as using project management tools, teamwork skills, and professional communication in a corporate environment. The mentor also shared valuable real-world experiences that helped me better plan my career path.
-
-**5. Company Culture & Team Spirit**  
-The company culture is very positive: everyone respects each other, works seriously but still keeps things enjoyable. When there are urgent projects, everyone works together and supports one another regardless of their position. This made me feel like a real part of the team, even as an intern.
-
-**6. Internship Policies / Benefits**  
-The company provides an internship allowance and offers flexible working hours when needed. In addition, having the opportunity to join internal training sessions is a big plus.
-
----
+**6. Policies / Benefits for Interns**
+The company organizes small workshops, which serve as excellent opportunities to expand one’s professional network and broaden one’s knowledge.
 
 ### Additional Questions
-- What did you find **most satisfying** during your internship?  
-- What do you think the company **should improve** for future interns?  
-- If recommending to a friend, would you **suggest they intern here**? Why or why not?  
+- What I appreciate most is the structured work environment with clear rules and a consistent schedule. I personally value a stable workplace, as it allows me to focus effectively on my tasks. - One area where I believe the company could improve is by ensuring that updates are communicated more consistently via the portal. I have observed significant and important changes to the FCAJ guidelines—such as updates to submission procedures or workshop content—that directly impact our projects. Yet, there were rarely any notifications about these major changes on the portal or via WhatsApp. I am concerned that if team members do not check the guidelines constantly, their project development process could be severely affected in terms of both time and effort. That said, I truly appreciate the hard work of the Admin team.
+- If I were to recommend this program to friends interested in this field, I would still suggest AWS, as the knowledge one can gain here serves as a powerful springboard for future growth.
 
 ---
 
