@@ -25,9 +25,7 @@ chapter: false
 
 &emsp; **Thời gian thực tập:** Từ ngày 12/10/2026 đến ngày 31/12/2026
 
-![Ảnh đại diện của bạn](/images/avatar.png)
-
-
+<img width="960" height="1280" alt="me" src="https://github.com/user-attachments/assets/64ca7ce6-4f67-439b-bf2f-a60999a76179" />
 
 ### Nội dung báo cáo
 
