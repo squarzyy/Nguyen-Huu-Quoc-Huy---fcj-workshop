@@ -7,9 +7,9 @@ pre: " <b> 6. </b> "
 ---
 
 During my internship at **AWS** from **12/10** to **31/12**, I had the opportunity to learn, practice, and apply the knowledge acquired in school to a real-world working environment.  
-I participated in **PMB prject**, through which I improved my skills in **Game design, team work,  **.  
+I participated in **PMB project**, through which I improved my skills in **Game design, Pixel art, Game Technical Lead and Tester**.  
 
-In terms of work ethic, I always strived to complete tasks well, complied with workplace regulations, and actively engaged with colleagues to improve work efficiency.
+In terms of work ethic, I always strived to complete given tasks well, complied with workplace regulations, and actively engaged with colleagues to improve work efficiency and make sure everything is according to plan.
 
 To objectively reflect on my internship period, I would like to evaluate myself based on the following criteria:
 
