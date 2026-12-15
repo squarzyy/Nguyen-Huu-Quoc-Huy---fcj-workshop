@@ -34,4 +34,5 @@ The company organizes small workshops, which serve as excellent opportunities to
 ---
 
 ### Suggestions & Expectations
-
+- I would appreciate it if the company could find a more nuanced way to address policy violations. While I understand that the general live announcements made by the Admin team serve to keep everyone alert, they also create an intangible sense of pressure in the workplace and disrupt people’s train of thought. I hope the Admin team can adopt a more professional approach—one that aligns better with a friendly workplace culture.
+- Unfortunately, this is not the professional path I wish to pursue in the future. However, this work experience as AWS is worth once in a life and I glad to have a chance.
