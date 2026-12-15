@@ -6,12 +6,13 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
-During my internship at **AWS** from **12/10** to **31/12**, I had the opportunity to learn, practice, and apply the knowledge acquired in school to a real-world working environment.  
-I participated in **PMB project**, through which I improved my skills in **Game design, Pixel art, Game Technical Lead and Tester**.  
+During my internship at **AWS** from **October 12** to **December 31**, I had the opportunity to learn, practice, and apply my knowledge within a real-world professional environment.
 
-In terms of work ethic, I always strived to complete given tasks well, complied with workplace regulations, and actively engaged with colleagues to improve work efficiency and make sure everything is according to plan.
+I participated in the **PMB project**, through which I enhanced my skills in **game design, pixel art, game technical leadership, and quality assurance (testing)**.
 
-To objectively reflect on my internship period, I would like to evaluate myself based on the following criteria:
+Regarding professional ethics, I consistently strove to complete assigned tasks effectively, adhered to workplace policies, and collaborated proactively with my colleagues to improve work efficiency and ensure that everything remained on schedule.
+
+To provide an objective assessment of my internship period, I have evaluated my performance based on the following criteria:
 
 | No. | Criteria                            | Description                                                                                      | Good | Fair | Average |
 | --- | ----------------------------------- | ------------------------------------------------------------------------------------------------ | ---- | ---- | ------- |
