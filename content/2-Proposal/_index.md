@@ -10,7 +10,7 @@ pre: " <b> 2. </b> "
 ## A Co-op puzzle game that player passing balls between eachothers to the basket.
 
 ### 1. Executive Summary
-The P.M.B (Pass me Bro) is designed for the Headless Game team in Hanoi to launch a web version of their game for easier marketing and collect player's play data purpose before the official release. The game support both mutiplayer (Co-op 3 members) and single player . The platform leverages AWS Serverless services to deliver real-time monitoring, predictive analytics, and cost efficiency, with access restricted to 5 lab members via Amazon Cognito.
+The P.M.B (Pass me Bro) is designed for the Headless Game team in Hanoi to launch a web version of their game for easier marketing and collect player's feedback before the official release. The game support both mutiplayer (Co-op 3 members) and single player . The platform leverages AWS Serverless services to deliver real-time monitoring, predictive analytics, and cost efficiency, with access restricted to 5 lab members via Amazon Cognito.
 
 ### 2. Problem Statement
 ### What’s the Problem?
@@ -27,15 +27,14 @@ The solution establishes a foundational resource for lab members to develop a la
 ### 3. Solution Architecture
 The platform employs a serverless AWS architecture to manage data from 5 Raspberry Pi-based stations, scalable to 15. Data is ingested via AWS IoT Core, stored in an S3 data lake, and processed by AWS Glue Crawlers and ETL jobs to transform and load it into another S3 bucket for analysis. Lambda and API Gateway handle additional processing, while Amplify with Next.js hosts the dashboard, secured by Cognito. The architecture is detailed below:
 
-![IoT Weather Station Architecture](/images/2-Proposal/edge_architecture.jpeg)
 
-![IoT Weather Platform Architecture](/images/2-Proposal/platform_architecture.jpeg)
+On AWS services we are going to use Amazon S3 + Amazon CloudFront for frontend hosting which store and distribute globally static web files( HTML, JS, JSON, Phaser, sounds). Amazon API Gateway (HTTPS APIs) and AWS Lambda for room creation and invite link generation. Amazon DynamoDb for rapid NoSQL database connection. Amazon API Gateways to manage Websocket connection so players can receive data through AWS. Lastly is AWS Fargate for serverless and pay-as-you-go compute engine for in game tasks and work with Amazon Elastic Container Service.
 
 ### AWS Services Used
-- **AWS IoT Core**: Ingests MQTT data from 5 stations, scalable to 15.
-- **AWS Lambda**: Processes data and triggers Glue jobs (two functions).
-- **Amazon API Gateway**: Facilitates web app communication.
-- **Amazon S3**: Stores raw data in a data lake and processed outputs (two buckets).
+- **Amazon S3**: Ingests MQTT data from 5 stations, scalable to 15.
+- **Amazon CloudFront**: Frontend hosting and globally static web files ( HTML, JS, JSON, Phaser, sounds).
+- **Amazon API Gateway**: Process web app communication.
+- **AWS Lambda**: Stores raw data in a data lake and processed outputs (two buckets).
 - **AWS Glue**: Crawlers catalog data, and ETL jobs transform and load it.
 - **AWS Amplify**: Hosts the Next.js web interface.
 - **Amazon Cognito**: Secures access for lab users.
