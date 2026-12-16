@@ -10,7 +10,7 @@ pre: " <b> 2. </b> "
 ## A Co-op puzzle web game that player passing balls between eachothers to the basket.
 
 ### 1. Executive Summary
-The P.M.B (Pass me Bro) is designed for the Headless Game team in Hanoi to launch a web version of their game for easier marketing and collect player's feedback before the official release. The game support both mutiplayer (Co-op 3 members) and single player . The platform leverages AWS Serverless services to deliver real-time monitoring, predictive analytics, and cost efficiency, with access restricted to 5 lab members via Amazon Cognito.
+The P.M.B (Pass me Bro) is designed for the Headless Game team in Hanoi to launch a web version of their game for easier marketing and collect player's feedback before the official release. The game support both mutiplayer (Co-op 3 members) and single player.
 
 ### 2. Problem Statement
 ### What’s the Problem?
