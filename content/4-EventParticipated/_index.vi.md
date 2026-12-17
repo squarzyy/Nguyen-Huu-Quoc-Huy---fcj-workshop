@@ -24,7 +24,7 @@ Trong quá trình thực tập, em đã tham gia **3** events bao gồm.
 
 
 ### [Event 2](4.2-Event2/)
-&emsp;**Tên sự kiện:** GenAI-powered App-DB Modernization workshop
+&emsp;**Tên sự kiện:** AWS Study Group Meet Up - Student Community Day 2026
 
 &emsp;**Thời gian:** 09:00 ngày 15/12/2026
 
@@ -32,14 +32,14 @@ Trong quá trình thực tập, em đã tham gia **3** events bao gồm.
 
 &emsp;**Vai trò trong sự kiện:** Người tham dự 
 
-&emsp;**Nội dung:**  
+&emsp;**Nội dung:** Sự kiện meet up cộng đồng AWS Study Group.
 
-&emsp;**Bài học:** 
+&emsp;**Bài học:** Gặp gỡ được những anh chị giàu kinh nghiệm, cộng đồng và nhà sáng lập AWS Study Group.
 
 
 
 ### [Event 3](4.3-Event3/)
-&emsp;**Tên sự kiện:** GenAI-powered App-DB Modernization workshop
+&emsp;**Tên sự kiện:** Cloud Ops in Enterprise
 
 &emsp;**Thời gian:** 09:00 ngày 12/12/2026
 
@@ -47,7 +47,7 @@ Trong quá trình thực tập, em đã tham gia **3** events bao gồm.
 
 &emsp;**Vai trò trong sự kiện:** Người tham dự 
 
-&emsp;**Nội dung:**  
+&emsp;**Nội dung:** Cloud Ops trong doanh nghiệp
 
-&emsp;**Bài học:** 
+&emsp;**Bài học:** Kĩ năng giải quyết rủi ro và các kiến thức về Cloud Ops
 
