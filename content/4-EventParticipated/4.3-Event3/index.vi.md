@@ -6,13 +6,11 @@ chapter: false
 pre: " <b> 4.3. </b> "
 ---
 
-# CloudOps: Enterpraise in Actions
+# Cloud Ops: Enterpraise in Actions
 
 ### Mục Đích Của Sự Kiện
 
-- Chia sẻ kinh nghiệm thực chiến từ nhiều 
-- Hội tụ và gặp mặt các trụ cột xây dựng nên AWS Study Group
-- Gặp gỡ các thành viên từ nhiều trường liên kết khác nhau
+- Chia sẻ kinh nghiệm về Cloud Ops
 
 ### Danh Sách Diễn Giả
 
@@ -40,19 +38,18 @@ Học hỏi các phương pháp vận hành Cloud an toàn theo scale cho các �
 
 #### Build, Break, Heal
 
-- Khám phá các bước Build, Break và Heal trong CloudOps
-- Kỹ năng Standardize, Prove và Automate
+- Khám phá các bước Build, Break và Heal trong CloudOps.
+- Kỹ năng Standardize, Prove và Automate.
 
 #### VPC Peering & Transit Gateway: Connecting the Sky
 
-- Kỹ năng giải quyết vấn đề.
-- Trao đổi về phương pháp làm việc.
+- Hiểu thêm về phương pháp VPC Peering.
+- Các phương pháp Transit Gateway.
 
-#### VPC Peering & Transit Gateway: Connecting the Sky
+#### Sống Hay Sập
 
-- Hiểu thêm về VPC Peering.
-- Có cái nhìn sâu hơn về Transit Gateway.
-- Route Table
+- Dự đoán các trường hợp rủi ro và sập của một hệ thống AZ
+- Phòng ngừa và biện pháp.
   
 ### Những Gì Học Được
 
@@ -63,20 +60,15 @@ Học hỏi các phương pháp vận hành Cloud an toàn theo scale cho các �
 
 ### Trải nghiệm trong event
 
-Sau khi Tham gia workshop **“Student Community Day 2026”** mình đã có được một cái nhìn tích cực về cộng đồng AWS Study Group, Một số trải nghiệm nổi bật:
-
-#### Học hỏi từ các diễn giả có chuyên môn và người khởi xuóng
-- Có cái nhìn sâu hơn về lĩnh vực Cloud Computing cũng như về cộng đồng.
-- Được truyền lửa từ các anh chị diễn giả.
+Sau khi Tham gia workshop **“Cloud Ops: Enterprise in Actions ”** mình đã có được thêm nhiều thông tin hữu ích về phát triển và ứng dụng Cloud Ops:
+#### Học hỏi từ các diễn giả có chuyên môn
+- Có cái nhìn sâu hơn về lĩnh vực Cloud Ops cũng như về cách triển khai hệ thống an toàn.
+- Tìm hiểu xu hướng Cloud Ops.
 
 #### Tham gia các Minigame thú vị
-- Trực tiếp tham gia mini game được tổ chức.
-
-#### Kết nối và trao đổi
-- Có cơ hội trao đổi trực tiếp với các anh chị về lĩnh vực và kinh nghiệm.
-- Giao lưu và kết được nhiều bạn mới.
+- Trực tiếp tham gia mini game được tổ chức, góp phần vào quá trình chinh phục giải thưởng và đánh bại boss của game cùng mọi người
 
 #### Một số hình ảnh khi tham gia sự kiện
-<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/b4f1f4b8-6023-4b4f-9797-5ff12239e2fa" />
+<img width="2560" height="1920" alt="event3" src="https://github.com/user-attachments/assets/66f63a14-88e0-44d8-bde8-121fc383e72c" />
 
 > Tổng thể, sự kiện không chỉ cung cấp kiến thức kỹ thuật mà còn giúp mình mở khóa nhiều kĩ năng cứng lẫn mềm thông qua việc kết nối và trao đổi.
