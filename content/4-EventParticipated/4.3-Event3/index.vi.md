@@ -16,15 +16,10 @@ pre: " <b> 4.3. </b> "
 
 ### Danh Sách Diễn Giả
 
-- **An**
-- **Lý** 
-- **Anh**
-- **Hưng**
-- **Kha**
-- **Phúc**
-- **Duy**
-- **Thiện**
-- **Thi**
+- **Khiem**
+- **Luc** 
+- **Khang**
+- **Hao**
 
 ### Nội Dung Nổi Bật
 
@@ -36,17 +31,28 @@ pre: " <b> 4.3. </b> "
 
 #### From Secure Code to safe release
 
-Thực hiện, học hỏi nguyên nhân và lí do bảo mật mạng Cloud cần được tập trung.
+Học hỏi các phương pháp vận hành Cloud an toàn theo scale cho các đội ngũ.
 
-- Bảo vệ hệ thống theo nhiều lớp.
-- Những dịch vụ bảo mật có sẵn trên AWS (SG, Network ACLs,...)
-- Tách biệt theo hệ thống, Kiểm soát rủi ro, kiểm tra liên tục
+- 3 yếu tố rủi ro hi update ( Vulerability Library, user limit, broken features) 
+- Tự động hóa CloudOps dưới sự kiểm soát. 
+- 6 area của Cloud Ops (Provisioning, Security, Governance, Cost Management Monitoring Incident Response)
+- 4 cách sử dụng features flags.
 
-#### Những chia sẻ chung từ các trường đại học liên kết
+#### Build, Break, Heal
 
-- Kinh nghiệm thực chiến.
+- Khám phá các bước Build, Break và Heal trong CloudOps
+- Kỹ năng Standardize, Prove và Automate
+
+#### VPC Peering & Transit Gateway: Connecting the Sky
+
 - Kỹ năng giải quyết vấn đề.
 - Trao đổi về phương pháp làm việc.
+
+#### VPC Peering & Transit Gateway: Connecting the Sky
+
+- Hiểu thêm về VPC Peering.
+- Có cái nhìn sâu hơn về Transit Gateway.
+- Route Table
   
 ### Những Gì Học Được
 
