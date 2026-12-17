@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 4.3. </b> "
 ---
 
-#CloudOps: Enterpraise in Actions”
+# CloudOps: Enterpraise in Actions
 
 ### Mục Đích Của Sự Kiện
 
