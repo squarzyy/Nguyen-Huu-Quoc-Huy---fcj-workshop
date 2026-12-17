@@ -39,7 +39,7 @@ Trong quá trình thực tập, em đã tham gia **3** events bao gồm.
 
 
 ### [Event 3](4.3-Event3/)
-&emsp;**Tên sự kiện:** Cloud Ops in Enterprise
+&emsp;**Tên sự kiện:** Cloud Ops: Enterpraise in Actions
 
 &emsp;**Thời gian:** 09:00 ngày 12/12/2026
 
