@@ -128,6 +128,7 @@ You can find the budget estimation on the [AWS Pricing Calculator](https://calcu
 Or you can download the [Budget Estimation File](../attachments/budget_estimation.pdf).
 
 ### Infrastructure Costs (Pending)
+
 - AWS Services:
     - AWS Lambda: $0.00/month (1,000 requests, 512 MB storage).
     - S3 Standard: $0.15/month (6 GB, 2,100 requests, 1 GB scanned).
@@ -139,8 +140,6 @@ Or you can download the [Budget Estimation File](../attachments/budget_estimatio
     - MQTT (IoT Core): $0.08/month (5 devices, 45,000 messages).
 
 Total: $0.7/month, $8.40/12 months
-
-- Hardware: $265 one-time (Raspberry Pi 5 and sensors).
 
 ### 7. Risk Assessment
 #### Risk Matrix
