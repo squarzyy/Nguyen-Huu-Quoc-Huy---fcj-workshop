@@ -71,7 +71,7 @@ The EC2 backend is placed in a VPC and is associated with a security group. The 
 <img width="1242" height="418" alt="AWS Architecture-P M B - End-to-End Workflow drawio" src="https://github.com/user-attachments/assets/9c69c324-2a3f-46d2-9930-8a945d6ef8bc" />
 
 
-### AWS Services Used
+### AWS Services and external tools Used
 - **Amazon CloudFront:** Delivers frontend assets and serves as the entry point for API and Socket.IO traffic.
 - **Amazon S3:** Stores the static frontend files, including HTML, CSS, JavaScript, and game assets.
 - **Amazon EC2:** Runs the Node.js, Express, and Socket.IO backend.
