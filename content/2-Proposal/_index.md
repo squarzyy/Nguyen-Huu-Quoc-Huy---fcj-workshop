@@ -159,9 +159,12 @@ Total: $0.7/month, $8.40/12 months
 - **Database availability or data loss:** Establish a backup and recovery process appropriate to the selected MongoDB Atlas plan.
 
 #### Mitigation Strategies (Pending)
-- Network: Local storage on Raspberry Pi with Docker.
-- Sensors: Regular checks and spares.
-- Cost: AWS budget alerts and optimization.
+- **Network interruptions:** Socket.IO automatic reconnection on the client, with a documented rejoin window. A player who returns within the window resumes the same room and match, and room state is kept on the server during that window.
+- **Single-instance failure or overload:** Monitor EC2 CPU, memory, and open connections in CloudWatch, with alarms set before the instance reaches its limits. Load-test the expected concurrent rooms before launch to establish the instance size and the connection limit.
+- **Multiplayer state inconsistency:** The server is the authority for match-critical actions (throws, passes, star collection, scoring). Clients render server-confirmed state and do not compute results on their own.
+- **Unauthorized access or abuse:** Restrict backend access through Security Group rules that allow only CloudFront and administrative access. Validate JWTs, room membership, and host permissions on every protected route and socket event. Rate-limit login, user search, and friend requests.
+- **Unexpected costs:** Set AWS Budgets alerts on EC2, CloudFront, S3, and CloudWatch spend, and review the monthly bill against the estimate. Use log retention limits in CloudWatch to control storage growth.
+Database availability or data loss: Use MongoDB Atlas automated backups and point-in-time restore where the chosen tier supports them. Keep database credentials in Secrets Manager or Parameter Store, not in source code.
 
 #### Contingency Plans (Pending)
 - **EC2 instance failure:** Relaunch the backend from its infrastructure-as-code template or AMI, and restore the environment configuration from Secrets Manager or Parameter Store. Active matches are lost in this case, and players are returned to the lobby.
