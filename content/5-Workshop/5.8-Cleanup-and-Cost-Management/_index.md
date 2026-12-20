@@ -30,7 +30,7 @@ The `PMB-Monthly-Cost-Budget` budget was configured with a monthly limit of USD 
 
 The forecasted amount represents an estimate rather than actual spending.
 
-![AWS budget overview before cleanup](/images/5-Workshop/5.8-Cleanup-and-Cost-Management/aws-budget-before-cleanup.png)
+<img width="1917" height="930" alt="aws-budget-before-cleanup" src="https://github.com/user-attachments/assets/941c0171-4242-44d2-878e-953d6f8b6036" />
 
 ### AWS Pricing Calculator Estimate
 
@@ -82,7 +82,7 @@ The resource inventory included:
 
 The inventory was reviewed before deletion to identify dependencies and avoid removing resources that might still be required.
 
-![AWS resource inventory before cleanup](/images/5-Workshop/5.8-Cleanup-and-Cost-Management/aws-resource-inventory.png)
+<img width="3829" height="2792" alt="aws-resource-inventory" src="https://github.com/user-attachments/assets/24a6056b-78e9-41e3-bef6-06e7e220b639" />
 
 ### Resource Cleanup
 
@@ -99,7 +99,7 @@ The cleanup process was planned around the project architecture:
 
 Shared or externally managed resources, including MongoDB Atlas, must not be deleted without authorization.
 
-![AWS resource cleanup process](/images/5-Workshop/5.8-Cleanup-and-Cost-Management/aws-cleanup-process.png)
+<img width="4484" height="2812" alt="aws-cleanup-process" src="https://github.com/user-attachments/assets/949e9ec4-40c5-426c-a395-4e4cd3445682" />
 
 ### Cleanup Verification
 
@@ -109,7 +109,7 @@ The verification includes checking the EC2 instance state, Elastic IP allocation
 
 AWS Billing should also be reviewed again after the cleanup because billing information may take time to reflect resource changes.
 
-![AWS cleanup verification](/images/5-Workshop/5.8-Cleanup-and-Cost-Management/aws-cleanup-verification.png)
+<img width="3862" height="3974" alt="aws-cleanup-verification" src="https://github.com/user-attachments/assets/b2012906-24d2-446c-8453-7796bae89075" />
 
 ### Conclusion
 
