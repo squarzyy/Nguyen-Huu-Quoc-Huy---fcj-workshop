@@ -18,7 +18,7 @@ chapter: false
 &emsp; **University:** University of Greenwich Vietnam | Ho Chi Minh
 &emsp; **Major:** Information Technology
 
-&emsp; **Class:** AWS102026
+&emsp; **Class:** COS1201
 
 &emsp; **Internship Company:** Amazon Web Services Viet Nam Company Limited
 
