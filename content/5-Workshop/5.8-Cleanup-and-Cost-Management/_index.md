@@ -60,7 +60,7 @@ The CloudFront traffic values were illustrative assumptions, while the CloudWatc
 
 The cost estimate was exported as a CSV file for record-keeping and future cost comparison.
 
-[Download PMB AWS MVP Cost Estimate (CSV)](/files/5-Workshop/5.8-Cleanup-and-Cost-Management/PMB-AWS-MVP-Cost-Estimate.csv)
+[PMB-AWS-MVP-Cost-Estimate.csv](https://github.com/user-attachments/files/36619477/PMB-AWS-MVP-Cost-Estimate.csv)
 
 The estimated amount is not an actual AWS bill. Actual charges may vary depending on resource usage, applicable free-tier benefits, credits, discounts, and other pricing conditions.
 
