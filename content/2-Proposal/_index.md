@@ -6,15 +6,20 @@ chapter: false
 pre: " <b> 2. </b> "
 ---
 
+# Members
+- Nguyễn Hữu Quốc Huy 
+- Nguyễn Hồng Nam
+- Đặng Dương Mạnh Dũng
+
 # P.M.B - Browser-based cooperative multiplayer game
 ## A co-op puzzle web game where players pass balls to each other and into the basket.
 
 ### 1. Executive Summary
-The P.M.B (Pass me Bro) is designed for the Headless Game team in Hanoi to launch a web version of their game for easier marketing and collect player's feedback before the official release. The game supports both single-player and online cooperative multiplayer. A multiplayer room has three player slots and requires all three players to be ready before the host can start the match. This proposal covers the browser game and its supporting account, social, and match services.
+The P.M.B (Pass me Bro) is designed as a web game for easier marketing, developing, access and collect player's feedback before the official release. The game supports both single-player and online cooperative multiplayer. A multiplayer room has three player slots and requires all three players to be ready before the host can start the match. This proposal covers the browser game and its supporting account, social, and match services.
 
 ### 2. Problem Statement
 ### What’s the Problem?
-The Headless Game team needs a web version of P.M.B that players can open in a browser during the pre-release marketing period. The game needs a backend for accounts, room management, and multiplayer communication, as well as persistent storage for profiles, friends, and rankings. The team also states that a straightforward way to share access to the game is through shared links.
+Developing a game made from commercial game engines in the period of 3 months is something we need to investigate further because the curve of learning is steed so we figure out making it as a browser based game is easier, to test our ideas and can use AWS services to operate some of the game functions. The game needs a backend for accounts, room management, and multiplayer communication, as well as persistent storage for profiles, friends, and rankings. The team also states that a straightforward way to share access to the game is through shared links.
 
 ### The Solution
 The game uses well-known web technology: HTML5 for structure and CSS for styling. Phaser 4 serves as the game engine on the client side, responsible for graphics rendering and game elements, with Matter.js (bundled with Phaser) as the physics engine. Node.js with Express and Socket.IO runs the backend, handling HTTP APIs, authentication, room lifecycle, and real-time connections.
@@ -62,7 +67,7 @@ Financial return and monthly savings have not yet been quantified. They should b
 ### 3. Solution Architecture
 The architecture has two main traffic paths. For game delivery, a player’s browser sends an HTTPS request to CloudFront, which serves frontend assets from a private S3 origin using Origin Access Control (OAC). For game services, API and Socket.IO requests pass through CloudFront to the Node.js backend on EC2. The backend reads and writes application data in MongoDB Atlas, including users, rooms, and rankings.
 
-The EC2 backend is placed in a VPC and is associated with a security group. The diagram also shows IAM, AWS Systems Manager, and Amazon CloudWatch for permissions, instance management, and monitoring. The diagram depicts one EC2 backend instance, so the initial design should be treated as a single-instance deployment until redundancy and scaling are added. This keeps the current Socket.IO contract; an API Gateway WebSocket + Lambda design would require a deliberate protocol and state-management redesign and is not part of this baseline.
+The EC2 backend is placed in a VPC and is associated with a security group. The diagram also shows IAM, AWS Systems Manager, and Amazon CloudWatch for permissions, instance management, and monitoring. The diagram depicts one EC2 backend instance, so the initial design should be treated as a single-instance deployment until redundancy and scaling are added. This keeps the current Socket.IO contract; an API Gateway WebSocket and Lambda design would require a deliberate protocol and state-management redesign and is not part of this baseline.
 
 **Architecture:**
 <img width="3415" height="2099" alt="AWS Architecture-P M B - AWS Architecture drawio (2)" src="https://github.com/user-attachments/assets/6f779358-b2c8-4d73-8ff6-6ac86ecd7d69" />
@@ -114,32 +119,26 @@ The EC2 backend is placed in a VPC and is associated with a security group. The 
 - **Operations:** IAM permissions, Security Group rules, Systems Manager access, CloudWatch monitoring, and secrets management.
 - **Deployment decisions to confirm:** EC2 instance size, backend origin configuration, database tier, backup approach, expected concurrent players, and WebSocket connection limits.
 
-### 5. Timeline & Milestones (Pending)
+### 5. Timeline & Milestones 
 **Project Timeline**
-- Pre-Internship (Month 0): 1 month for planning and old station review.
-- Internship (Months 1-3): 3 months.
-    - Month 1: Study AWS and upgrade hardware.
-    - Month 2: Design and adjust architecture.
-    - Month 3: Implement, test, and launch.
-- Post-Launch: Up to 1 year for research.
+- Internship (Months 10-12): 3 months.
+    - Month 10: Learn AWS services and knowledge, planning for a Game Design Document.
+    - Month 11: Start bringing project to life, programming, making arts and wire with AWS services.
+    - Month 12: Build, testing and polish the final product.
+      
+### 6. Budget Estimation 
+<img width="1917" height="931" alt="image" src="https://github.com/user-attachments/assets/3581b074-e0d2-4863-90da-fa33319135d4" />
 
-### 6. Budget Estimation (Pending)
-You can find the budget estimation on the [AWS Pricing Calculator](https://calculator.aws/#/estimate?id=621f38b12a1ef026842ba2ddfe46ff936ed4ab01).  
-Or you can download the [Budget Estimation File](../attachments/budget_estimation.pdf).
-
-### Infrastructure Costs (Pending)
-
-- AWS Services:
-    - AWS Lambda: $0.00/month (1,000 requests, 512 MB storage).
-    - S3 Standard: $0.15/month (6 GB, 2,100 requests, 1 GB scanned).
-    - Data Transfer: $0.02/month (1 GB inbound, 1 GB outbound).
-    - AWS Amplify: $0.35/month (256 MB, 500 ms requests).
-    - Amazon API Gateway: $0.01/month (2,000 requests).
-    - AWS Glue ETL Jobs: $0.02/month (2 DPUs).
-    - AWS Glue Crawlers: $0.07/month (1 crawler).
-    - MQTT (IoT Core): $0.08/month (5 devices, 45,000 messages).
-
-Total: $0.7/month, $8.40/12 months
+| Service | Usage | Estimated cost (USD/month) |
+|---|---|---|
+| Amazon EC2 | t3.micro instance, 730 hrs | $9.64 |
+| Amazon EC2 | 16 GB gp3 EBS volume | $1.54 |
+| Amazon VPC | Public IPv4 address, 730 hrs | $3.65 |
+| AWS Secrets Manager | 1 secret, 1,000 API requests | $0.41 |
+| Amazon CloudFront | 5,000 HTTPS requests, 1 GB data transfer out | $0.13 |
+| Amazon CloudWatch | Log storage (minimal) | $0.00 |
+| Amazon S3 | 0.053 GB storage | $0.00 |
+| **Total** | | **$15.35** |
 
 ### 7. Risk Assessment
 #### Risk Matrix
