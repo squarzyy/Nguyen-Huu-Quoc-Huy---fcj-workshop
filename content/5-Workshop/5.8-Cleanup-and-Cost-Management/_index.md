@@ -16,7 +16,7 @@ Before cleaning up the infrastructure, the AWS Billing dashboard and AWS Budgets
 
 The AWS Billing dashboard was used to review the estimated charges for December 2026. At the time of inspection, the estimated grand total was USD 0.00, with the account's available plan and credits taken into consideration.
 
-![AWS billing overview before cleanup](/images/5-Workshop/5.8-Cleanup-and-Cost-Management/aws-cost-before-cleanup.png)
+<img width="1917" height="863" alt="aws-cost-before-cleanup" src="https://github.com/user-attachments/assets/fefdb641-9607-4f9b-a13a-bb59ed39c3f4" />
 
 ### AWS Budget Review
 
