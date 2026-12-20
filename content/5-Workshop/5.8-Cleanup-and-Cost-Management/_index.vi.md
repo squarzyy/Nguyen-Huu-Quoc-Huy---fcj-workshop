@@ -23,7 +23,7 @@ Trước khi cleanup hạ tầng, AWS Billing và AWS Budgets được kiểm tr
 
 AWS Billing Dashboard được sử dụng để kiểm tra chi phí ước tính trong tháng 12/2026. Tại thời điểm kiểm tra, tổng chi phí ước tính (Estimated grand total) hiển thị là USD 0.00, có xét đến gói sử dụng và credits hiện có của tài khoản.
 
-![Tổng quan AWS Billing trước khi cleanup](/images/5-Workshop/5.8-Cleanup-and-Cost-Management/aws-cost-before-cleanup.png)
+<img width="1917" height="863" alt="aws-cost-before-cleanup" src="https://github.com/user-attachments/assets/02e05fb4-3621-4dce-8dda-2f30aaa4ad8f" />
 
 ### Kiểm tra AWS Budget
 
@@ -37,7 +37,7 @@ Ngân sách `PMB-Monthly-Cost-Budget` được cấu hình với giới hạn US
 
 Chi phí dự báo là giá trị ước tính, không phải chi phí thực tế đã phát sinh.
 
-![Tổng quan AWS Budget trước khi cleanup](/images/5-Workshop/5.8-Cleanup-and-Cost-Management/aws-budget-before-cleanup.png)
+<img width="1917" height="930" alt="aws-budget-before-cleanup" src="https://github.com/user-attachments/assets/bf46b511-cafd-4b31-9e7e-b63e6139dbe1" />
 
 ### Ước tính chi phí bằng AWS Pricing Calculator
 
@@ -67,7 +67,7 @@ Các giá trị traffic của CloudFront là giả định minh họa, trong khi
 
 File dự toán chi phí được xuất từ AWS Pricing Calculator:
 
-[Tải xuống PMB AWS MVP Cost Estimate (CSV)](/files/5-Workshop/5.8-Cleanup-and-Cost-Management/PMB-AWS-MVP-Cost-Estimate.csv)
+[PMB-AWS-MVP-Cost-Estimate.csv](https://github.com/user-attachments/files/36619477/PMB-AWS-MVP-Cost-Estimate.csv)
 
 Đây là chi phí ước tính, không phải hóa đơn AWS thực tế. Chi phí thực tế có thể thay đổi tùy theo mức sử dụng tài nguyên, Free Tier, credits, discounts và các điều kiện tính giá khác.
 
@@ -89,7 +89,8 @@ Danh sách tài nguyên được kiểm tra bao gồm:
 
 Việc kiểm kê được thực hiện trước khi xóa nhằm xác định các mối liên hệ phụ thuộc và tránh xóa nhầm tài nguyên vẫn còn cần thiết.
 
-![Danh sách tài nguyên AWS trước khi cleanup](/images/5-Workshop/5.8-Cleanup-and-Cost-Management/aws-resource-inventory.png)
+<img width="3829" height="2792" alt="aws-resource-inventory" src="https://github.com/user-attachments/assets/da9e61b1-bd5d-4821-b8ae-631833160b44" />
+
 
 ### Quy trình Cleanup tài nguyên
 
@@ -106,7 +107,7 @@ Quy trình cleanup được xây dựng dựa trên kiến trúc thực tế c�
 
 Các tài nguyên dùng chung hoặc do thành viên khác quản lý, bao gồm MongoDB Atlas, không được xóa khi chưa có sự cho phép.
 
-![Quy trình cleanup tài nguyên AWS](/images/5-Workshop/5.8-Cleanup-and-Cost-Management/aws-cleanup-process.png)
+<img width="4484" height="2812" alt="aws-cleanup-process" src="https://github.com/user-attachments/assets/aeea76ad-d3d9-4c45-ba88-322103897129" />
 
 ### Xác minh sau Cleanup
 
@@ -116,7 +117,8 @@ Các nội dung xác minh bao gồm trạng thái EC2 instance, Elastic IP, S3 b
 
 AWS Billing cũng cần được kiểm tra lại sau cleanup vì dữ liệu thanh toán có thể cần thời gian để cập nhật các thay đổi tài nguyên.
 
-![Xác minh cleanup tài nguyên AWS](/images/5-Workshop/5.8-Cleanup-and-Cost-Management/aws-cleanup-verification.png)
+<img width="3862" height="3974" alt="aws-cleanup-verification" src="https://github.com/user-attachments/assets/f723f1ad-4341-47e5-bbc1-31eee63986ae" />
+
 
 ### Kết luận
 
