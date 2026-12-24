@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Internship Report</title><link>https://squarzyy.github.io/Nguyen-Huu-Quoc-Huy---fcj-workshop/</link><description>Recent content on Internship Report</description><generator>Hugo</generator><language>en</language><lastBuildDate>Wed, 25 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://squarzyy.github.io/Nguyen-Huu-Quoc-Huy---fcj-workshop/index.xml" rel="self" type="application/rss+xml"/><item><title>Event 3</title><link>https://squarzyy.github.io/Nguyen-Huu-Quoc-Huy---fcj-workshop/4-eventparticipated/4.3-event3/</link><pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate><guid>https://squarzyy.github.io/Nguyen-Huu-Quoc-Huy---fcj-workshop/4-eventparticipated/4.3-event3/</guid><description>&lt;h1 id="cloud-ops-enterprise-in-action">Cloud Ops: Enterprise in Action&lt;/h1>
+&lt;h3 id="purpose-of-the-event">Purpose of the Event&lt;/h3>
+&lt;ul>
+&lt;li>Share experience about Cloud Ops&lt;/li>
+&lt;/ul>
+&lt;h3 id="list-of-speakers">List of Speakers&lt;/h3>
+&lt;ul>
+&lt;li>&lt;strong>Khiem&lt;/strong>&lt;/li>
+&lt;li>&lt;strong>Luc&lt;/strong>&lt;/li>
+&lt;li>&lt;strong>Khang&lt;/strong>&lt;/li>
+&lt;li>&lt;strong>Hao&lt;/strong>&lt;/li>
+&lt;/ul>
+&lt;h3 id="highlights">Highlights&lt;/h3>
+&lt;h4 id="fun-and-informative-mini-game">Fun and Informative Mini Game&lt;/h4>
+&lt;ul>
+&lt;li>A multiple-choice minigame revolving around the history and formation of the AWS Study Group.&lt;/li>
+&lt;li>Many limited and attractive prizes.&lt;/li>
+&lt;li>Engaging game rules.&lt;/li>
+&lt;/ul>
+&lt;h4 id="from-secure-code-to-safe-release">From Secure Code to Safe Release&lt;/h4>
+&lt;p>Learn secure Cloud operations practices at scale for teams.&lt;/p>
+&lt;ul>
+&lt;li>3 risk factors when updating (Vulnerable Library, user limit, broken features)&lt;/li>
+&lt;li>Automated CloudOps under control.&lt;/li>
+&lt;li>6 areas of Cloud Ops (Provisioning, Security, Governance, Cost Management, Monitoring, Incident Response)&lt;/li>
+&lt;li>4 ways to use feature flags.&lt;/li>
+&lt;/ul>
+&lt;h4 id="build-break-heal">Build, Break, Heal&lt;/h4>
+&lt;ul>
+&lt;li>Explore the Build, Break, and Heal steps in CloudOps.&lt;/li>
+&lt;li>Standardize, Prove, and Automate skills.&lt;/li>
+&lt;/ul>
+&lt;h4 id="vpc-peering--transit-gateway-connecting-the-sky">VPC Peering &amp;amp; Transit Gateway: Connecting the Sky&lt;/h4>
+&lt;ul>
+&lt;li>Gain a better understanding of the VPC Peering approach.&lt;/li>
+&lt;li>Transit Gateway approaches.&lt;/li>
+&lt;/ul>
+&lt;h4 id="stay-alive-or-crash">Stay Alive or Crash&lt;/h4>
+&lt;ul>
+&lt;li>Predict risk scenarios and outages of an AZ system.&lt;/li>
+&lt;li>Prevention and mitigation measures.&lt;/li>
+&lt;/ul>
+&lt;h3 id="key-takeaways">Key Takeaways&lt;/h3>
+&lt;h4 id="design-and-security-mindset">Design and Security Mindset&lt;/h4>
+&lt;ul>
+&lt;li>Always invest in Cloud security.&lt;/li>
+&lt;li>How to use built-in AWS services to secure projects.&lt;/li>
+&lt;/ul>
+&lt;h3 id="event-experience">Event Experience&lt;/h3>
+&lt;p>After participating in the &lt;strong>“Cloud Ops: Enterprise in Action”&lt;/strong> workshop, I gained a lot of useful information about developing and applying Cloud Ops:&lt;/p></description></item></channel></rss>
