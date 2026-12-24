@@ -26,7 +26,7 @@ During my internship, I participated in **3** events, including:
 ### [Event 2](4.2-Event2/)
 &emsp;**Event Name:** AWS Study Group Meet Up - Student Community Day 2026
 
-&emsp;**Time:** 09:00, December 15, 2026
+&emsp;**Time:** 09:00, December 5, 2026
 
 &emsp;**Location:** 26th Floor, Bitexco Financial Tower, 02 Hai Trieu Street, Sai Gon Ward, Ho Chi Minh City
 
