@@ -26,7 +26,7 @@ Trong quá trình thực tập, em đã tham gia **3** events bao gồm.
 ### [Event 2](4.2-Event2/)
 &emsp;**Tên sự kiện:** AWS Study Group Meet Up - Student Community Day 2026
 
-&emsp;**Thời gian:** 09:00 ngày 15/12/2026
+&emsp;**Thời gian:** 09:00 ngày 5/12/2026
 
 &emsp;**Địa điểm:** Tầng 26, tòa nhà Bitexco, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh
 
