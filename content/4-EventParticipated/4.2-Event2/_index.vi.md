@@ -1,6 +1,6 @@
 ---
 title: "Event 2"
-date: 2026-11-25
+date: 2026-11-5
 weight: 1
 chapter: false
 pre: " <b> 4.2. </b> "
